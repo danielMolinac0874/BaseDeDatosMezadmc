@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultorio Medico Fake:v</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">CONSULTORIO MEDICO</p>
+      <h1>Consultorio Medico Fake:v</h1>
+      <p>Bienvenido a mi consultorio médico aqui seras atendido por profesionales calificados de antartida </p>
+      <div class="form-actions">
+        <a href="#inicio" class="btn btn-primary">Ver acciones disponibles</a>
+        <a href="colecciones.html" class="btn btn-secondary">Collecciones</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" id="inicio">
+    <a href="#servicios">Servicios</a>
+    <a href="#colecciones">Colecciones</a>
+    <a href="#informacion">Información</a>
+  </nav>
+
+  <main>
+    <section class="intro section-card">
+      <div>
+        <h2>Consultorio Médico Fake:v</h2>
+        <p>Aqui encontraras toda la información sobre los servicios que ofrecemos y las colecciones de datos disponibles.</p>
+      </div>
+    </section>
+
+    <section class="section-card" id="servicios">
+      <div class="section-header">
+        <h2>Acciones disponibles</h2>
+      </div>
+      <div class="grid-3">
+        <article class="info-card">
+          <h3>Consulta médica</h3>
+          <p>Consulta general para ver si tienes tos o algo tambien tratamientos especializados.</p>
+        </article>
+        <article class="info-card highlight-card">
+          <h3>Registro de pacientes</h3>
+          <p>Registro y datos de pacientes enforma de colecciones</p>
+        </article>
+        <article class="info-card">
+          <h3>Citas</h3>
+          <p>Aqui podras agendar citas cuando quieras y ver que dias estaran disponibles basandote en las demas citas/p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-card" id="colecciones">
+      <div class="section-header">
+        <h2>colecciones</h2>
+        <p>Aqui se ven todos los medicos pacientes y citas con todos los datos que tenemos disponibles</p>
+      </div>
+      <div class="grid-2">
+        <article class="info-card">
+          <h3>Médicos</h3>
+          <p>Revisa los datos de los especialistas registrados y sus horarios.</p>
+          <a href="colecciones.html#medicos" class="btn btn-primary">Ir a Médicos</a>
+        </article>
+        <article class="info-card">
+          <h3>Pacientes</h3>
+          <p>Consulta los pacientes registrados y sus datos básicos.</p>
+          <a href="colecciones.html#pacientes" class="btn btn-primary">Ir a Pacientes</a>
+        </article>
+        <article class="info-card">
+          <h3>Consultas</h3>
+          <p>Visualiza la agenda de citas y el estado de cada solicitud.</p>
+          <a href="colecciones.html#consultas" class="btn btn-primary">Ir a Consultas</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section-card" id="informacion">
+      <div class="section-header">
+        <h2>Documentación de la base de datos</h2>
+        <p>MongoDB maneja datos en colecciones, no en tablas. Cada colección es un conjunto de documentos JSON que representan registros reales del consultorio.</p>
+      </div>
+      <article class="info-card full-width-card">
+        <h3>Cómo estructurar la aplicación</h3>
+        <p>Para conectar esta interfaz con MongoDB, tu backend debe exponer APIs que permitan:</p>
+        <ul>
+          <li>Obtener la lista de médicos y sus horarios.</li>
+          <li>Registrar nuevos pacientes y actualizar su historial.</li>
+          <li>Crear, consultar y cancelar citas.</li>
+          <li>Administrar el personal del consultorio.</li>
+        </ul>
+        <p>Ejemplo de rutas REST posibles:</p>
+        <ul>
+          <li><code>GET /api/medicos</code></li>
+          <li><code>POST /api/pacientes</code></li>
+          <li><code>GET /api/consultas</code></li>
+          <li><code>POST /api/personal</code></li>
+        </ul>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p>Consultorio Fake:v</p>
+      <p>Daniel Molina C. · Especialidad: Programación</p>
+    </div>
+  </footer>
+</body>
+</html>

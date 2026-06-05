@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alta de Pacientes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">REGISTRO DE PACIENTES -DR. MOLINA</p>
+      <h1>Alta de Pacientes</h1>
+      <p>Completa el formulario para registrar un paciente nuevo en el sistema.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-card">
+      <form action="altas.html" method="POST" class="form-grid">
+        <div class="form-field">
+          <label for="id_paciente">ID del Paciente</label>
+          <input id="id_paciente" type="number" name="id_paciente" required>
+        </div>
+
+        <div class="form-field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" name="nombre" required>
+        </div>
+
+        <div class="form-field">
+          <label for="apellidos">Apellidos</label>
+          <input id="apellidos" type="text" name="apellidos" placeholder="Ej: Perez" required>
+        </div>
+
+        <div class="form-field">
+          <label for="sexo">Sexo</label>
+          <input id="sexo" type="text" name="sexo" placeholder="Ej: Femenino" required>
+        </div>
+
+        <div class="form-field">
+          <label for="edad">Edad</label>
+          <input id="edad" type="number" name="edad" placeholder="Ej: 21" required>
+        </div>
+
+        <div class="form-field">
+          <label for="telefono">Teléfono</label>
+          <input id="telefono" type="number" name="telefono" placeholder="Ej: 555 555" required>
+        </div>
+
+        <div class="form-field">
+          <label for="fecha_nac">Fecha de Nacimiento</label>
+          <input id="fecha_nac" type="date" name="fecha_nac" required>
+        </div>
+
+        <div class="form-field full-width">
+          <label for="direccion">Dirección</label>
+          <input id="direccion" type="text" name="direccion" placeholder="Ej: Calle Azul, #2376" required>
+        </div>
+
+        <div class="form-field full-width form-actions">
+          <button type="submit" class="btn btn-primary">Dar de alta al Paciente</button>
+          <a href="index.html" class="btn btn-secondary">Volver al Inicio</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="section-card">
+    <p>Consultorio Fake:v</p>
+    <p>Daniel Molina C. · Especialidad: Programación</p>
+  </footer>
+</body>
+</html>
